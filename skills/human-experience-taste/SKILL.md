@@ -2,6 +2,7 @@
 name: human-experience-taste
 description: Apply human-centered emotional, aesthetic, usability, and craftsmanship judgment while creating or improving anything a person will see, hear, use, read, or experience. Use during planning, creation, review, and refinement of products, interfaces, code, images, video, 3D, writing, communication, workflows, and physical-product concepts.
 license: MIT
+compatibility: "Codex, Claude Code, OpenCode, Cursor, GitHub Copilot, and other Agent Skills-compatible runtimes."
 metadata:
   version: "0.1.0"
   category: "human-centered-creation"
