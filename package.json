@@ -1,0 +1,13 @@
+{
+  "name": "human-experience-taste",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Human-centered taste and experience quality for AI agents.",
+  "scripts": {
+    "test": "node --test",
+    "review:example": "node scripts/scorecard.mjs examples/scorecard.json",
+    "validate:skill": "node scripts/validate-skill.mjs"
+  },
+  "engines": { "node": ">=20" }
+}

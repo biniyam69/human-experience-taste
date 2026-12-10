@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "project": "replace-with-project-name",
+  "updated_at": null,
+  "persistence_consent": "not-yet-authorized",
+  "audience_context": [],
+  "stated_preferences": [],
+  "contextual_requirements": [],
+  "working_hypotheses": [],
+  "rejected_patterns": [],
+  "reference_examples": [],
+  "notes": [
+    "Keep project preferences separate from general principles.",
+    "Record evidence and context; do not infer sensitive traits.",
+    "Only persist after authorization or when project conventions explicitly allow it."
+  ]
+}

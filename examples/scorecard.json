@@ -1,0 +1,16 @@
+{
+  "artifact": "Example tax onboarding screen",
+  "audience": "A first-time small-business owner filing a return",
+  "experience_direction": ["calm", "clear", "trustworthy"],
+  "ratings": {
+    "intent_fit": { "score": 4, "evidence": "The screen keeps the user focused on one next step." },
+    "clarity": { "score": 4, "evidence": "The title and progress indicator explain where the user is." },
+    "usability_accessibility": { "score": 3, "evidence": "Keyboard flow works, but the helper text contrast needs checking." },
+    "trust_and_agency": { "score": 4, "evidence": "The screen explains why the requested information is needed." },
+    "emotional_resonance": { "score": 4, "evidence": "The tone is calm without promising an outcome." },
+    "aesthetic_coherence": { "score": 4, "evidence": "Spacing, type scale, and color use a consistent hierarchy." },
+    "craftsmanship": { "score": 3, "evidence": "The empty state is not yet designed." },
+    "contextual_coherence": { "score": 4, "evidence": "The language avoids tax jargon for a first-time filer." },
+    "delight_and_memorability": { "score": 3, "evidence": "The experience is reassuring but has no distinct moment of delight." }
+  }
+}
