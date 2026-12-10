@@ -105,7 +105,7 @@ Ratings help structure judgment; they are not objective measurements of beauty, 
 
 ## Try the showcase
 
-Open <code>website/index.html</code> locally, or visit the GitHub Pages site once the workflow has deployed. The showcase includes an interactive experience brief, the HET review dimensions, an original visual study, and a procedural 3D object built for this project.
+Open <code>website/index.html</code> locally, or visit the [live GitHub Pages showcase](https://biniyam69.github.io/human-experience-taste/). The showcase includes an interactive experience brief, the HET review dimensions, an original visual study, and a procedural 3D object built for this project.
 
 ## Project structure
 
