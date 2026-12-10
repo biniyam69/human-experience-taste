@@ -1,7 +1,7 @@
 # Human Experience & Taste
 
 [![Agent Skills](https://img.shields.io/badge/Agent%20Skill-open%20standard-202020)](https://agentskills.io)
-[![skills.sh](https://skills.sh/b/biniyam69/human-experience-taste)](https://skills.sh/b/biniyam69/human-experience-taste)
+[![skills.sh](https://skills.sh/b/biniyam69/human-experience-taste)](https://skills.sh/biniyam69/human-experience-taste/human-experience-taste)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 **Make the work correct. Make the experience matter.**
@@ -36,7 +36,7 @@ npx skills add biniyam69/human-experience-taste --skill human-experience-taste -
 npx skills add biniyam69/human-experience-taste --skill human-experience-taste --agent cursor
 ~~~
 
-The CLI supports many additional agents. Run <code>npx skills add --help</code> for the current agent list and options.
+The CLI supports many additional agents. Run <code>npx skills add --help</code> for the current agent list and options. The [skills.sh directory profile](https://skills.sh/biniyam69/human-experience-taste/human-experience-taste) becomes visible after the repository is discovered through a CLI install.
 
 ### Manual installation
 
