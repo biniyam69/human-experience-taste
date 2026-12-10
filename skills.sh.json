@@ -1,0 +1,13 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "top",
+  "groupings": [
+    {
+      "title": "Human Experience",
+      "description": "Human-centered judgment, taste, and craftsmanship for everything AI agents create.",
+      "skills": [
+        "human-experience-taste"
+      ]
+    }
+  ]
+}
